@@ -162,7 +162,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 - Open Source
 - OpenAPI Specification 3.1
-- API Design Rules 2.2
+- API Design Rules
 
 <!--
 - User story, told in words: we are going to build a government API, an Events API. The prompt in the first chain diagram says it
@@ -171,7 +171,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## API Design Rules (ADR)
 
-- The Dutch standard for REST APIs
+- The Dutch standard for government HTTP APIs
 - Concrete, testable rules, for example:
   - `/core/uri-version`: the major version goes in the URI (`/v1`)
   - `/core/version-header`: return the full version in an `API-Version` header
@@ -196,10 +196,22 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Step 2: fill in the input, together with AI
 <!-- _class: chain -->
-![w:972](./chain-3.png)
+![w:1029](./chain-3.png)
 <!--
 - The agent asks you what it cannot derive
 - And searches the Schema Register for what already exists
+-->
+
+## Work in progress: Schema Design Rules
+
+- The ADR say how an API behaves, not what goes inside its schemas
+- Examples: `title` and `description` mandatory, examples must validate, file naming, versioning
+- Standard extensions for the Dutch government, agreed upon once: `x-jsonld-type`, `x-unit`
+- Goal: schemas that are reusable, fit for AI and production-ready
+- The register's health score will be based on these rules
+<!--
+- Next JSON Schema version rejects unknown keywords without x-
+- Issues on GitHub: Geonovum/KP-APIs, label "WG: Schema design rules"
 -->
 
 ## input.yaml: reuse `Organisation`, add a filter
@@ -233,30 +245,9 @@ resources:
 - Filters become query parameters on the collection
 -->
 
-## Work in progress: Schema Design Rules
-
-- The ADR say how an API behaves, not what goes inside its schemas
-- Examples: `title` and `description` mandatory, examples must validate, file naming, versioning
-- Standard extensions for the Dutch government, agreed upon once: `x-jsonld-type`, `x-unit`
-- Goal: schemas that are reusable, fit for AI and production-ready
-- The register's health score will be based on these rules
-<!--
-- Next JSON Schema version rejects unknown keywords without x-
-- Issues on GitHub: Geonovum/KP-APIs, label "WG: Schema design rules"
--->
-
 ## Step 3: generate the contract
 <!-- _class: chain -->
 ![w:1160](./chain-4.png)
-
-## OAS Generator
-<!-- _class: image -->
-![tool-oas-generator](./tool-oas-generator.png)
-<!--
-- developer-overheid-nl.github.io/oas-generator
-- Left: minimal input. Right: a complete OpenAPI 3.1 boilerplate
-- The web app is for humans; the agent uses the same generator as a CLI
--->
 
 ## OAS Generator: a CLI on purpose
 
@@ -273,6 +264,15 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 - Cosmetic: the CLI reads JSON today, and npm 12 needs --allow-git=all for GitHub packages
 -->
 
+## OAS Generator
+<!-- _class: image -->
+![tool-oas-generator](./tool-oas-generator.png)
+<!--
+- developer-overheid-nl.github.io/oas-generator
+- Left: minimal input. Right: a complete OpenAPI 3.1 boilerplate
+- The same generator as a web app, for humans
+-->
+
 ## Boilerplate OpenAPI 3.1, ADR-compliant by default
 
 ```yaml
@@ -280,27 +280,32 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
   get:
     operationId: listEvents
     parameters:
-      - { name: organiser, in: query, required: false, schema: { type: string } }
+      - name: organiser
+        in: query
+        schema:
+          type: string
     responses:
       "200":
         headers:
-          API-Version: { $ref: "…/adr/2.2/common.yaml#/components/headers/API-Version" }
-          Link: { $ref: "…/adr/2.2/common.yaml#/components/headers/Link" }
+          API-Version:
+            $ref: …/adr/2.2/common.yaml#/components/headers/API-Version
         content:
           application/json:
-            schema: { $ref: "#/components/schemas/EventCollection" }
-      "400": { $ref: "…/adr/2.2/common.yaml#/components/responses/BadRequest" }
+            schema:
+              $ref: "#/components/schemas/EventCollection"
+      "400":
+        $ref: …/adr/2.2/common.yaml#/components/responses/BadRequest
 ```
 
-<style scoped>pre { font-size: 0.62em; }</style>
-
-- About 30 lines in, over 200 lines out (shown as YAML, `…` is `https://static.developer.overheid.nl/openapi-components`)
-- Headers and error responses reused from the ADR components
+<style scoped>pre { font-size: 0.75em; }</style>
 <!--
+- … is https://static.developer.overheid.nl/openapi-components
+- About 30 lines in, over 200 lines out
+- Headers and error responses reused from the ADR components
 - Collection wrapped in items, so paging can be added without a breaking change
 -->
 
-## Step 4: check it
+## Step 4: validate the OpenAPI Document
 <!-- _class: chain -->
 ![w:1160](./chain-5.png)
 
@@ -317,8 +322,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 ## DON Checker: validators answer the truth question
 
 ```sh
-npx @developer-overheid-nl/don-checker@latest \
-  validate --standard adr --input openapi.json
+npx @developer-overheid-nl/don-checker validate --standard adr --input openapi.json
 ```
 
 ```
@@ -328,69 +332,29 @@ Errors (1)
      path: ["servers","0","url"]
 ```
 
-- "Does this comply?" is answered by a tool with a fixed set of rules, not by the model
 - Exit code 1: the agent (or your pipeline) has to iterate
 - The generator left a TODO for the server URL, and the checker catches it
-
-<style scoped>pre { font-size: 0.7em; }</style>
-
-## Built on OpenLint
-
-- Successor of Spectral, moving to Open Source Europe
-- The Netherlands is on board via developer.overheid.nl, together with Italy and Germany
-- Same ruleset format: existing rulesets, including the ADR, work unchanged
-- Next: JSON Schema, so the Schema Design Rules become a ruleset too
+- Built on OpenLint, the successor of Spectral:
 
 ```diff
 - npx spectral lint openapi.yaml
 + npx openlint lint openapi.yaml
 ```
+
+<style scoped>pre { font-size: 0.7em; }</style>
 <!--
+- OpenLint moves to Open Source Europe; the Netherlands is on board via developer.overheid.nl, together with Italy and Germany
+- Same ruleset format: existing rulesets, including the ADR, work unchanged
 - Trigger in July: compromised dependency of Spectral, issues unanswered for weeks
--->
-
-## The AI fix loop
-
-```diff
-- "url": "@TODO: Add server URL"
-+ "url": "https://api.developer.overheid.nl/events/v1"
-```
-
-```
-Diagnostics: 1 (errors 0, warnings 1, info 0, hints 0)
-```
-
-- The agent reads the error and the "how to fix" link, fixes, runs the checker again
-- Exit code 0: on to the next step
-- Same check after every refinement: extra endpoints, filters, fields
-- The agent can't get past the rules. It may iterate, it may make mistakes, but it only moves on when the checker says yes
-<!--
-- Remaining warning: OAS 3.1 not yet on the list, mandatory from January 1
-- The URL is fictional
 -->
 
 ## Step 5: from contract to code
 <!-- _class: chain -->
 ![w:1160](./chain-6.png)
 
-## OpenAPI Generator
+## Codegen templates: our own flavours
 
-- Open source, generates servers and clients from an OpenAPI document
-- 50+ languages and frameworks
-- Bundle the OpenAPI Document first, so there are no external `$ref`s left
-
-```sh
-npx @redocly/cli bundle openapi.json --output openapi.bundled.json
-
-npx @openapitools/openapi-generator-cli generate \
-  -i openapi.bundled.json -g typescript-nestjs-server \
-  -t ./nestjs-fastify -o ./events-api
-```
-
-<style scoped>pre { font-size: 0.65em; }</style>
-
-## Codegen templates: our own flavour
-
+- Open source
 - Templates on top of OpenAPI Generator, so the generated code follows the ADR
 - Node.js, NestJS, Go, Java, Rust and Python
 - Request validation and problem details included
@@ -408,30 +372,6 @@ listEvents(@Query('organiser') organiser: string | undefined, ...)
 <!--
 - Node/NestJS furthest along, the others are basic variants
 -->
-
-## Mock API, before writing a single line of logic
-
-```sh
-npm run dev-mock
-curl -i http://localhost:1338/events
-```
-
-```
-HTTP/1.1 200 OK
-api-version: 1.0.0
-link: </events?page=1&perPage=20>; rel="first", </events?page=1&perPage=20>; rel="last"
-content-type: application/json; charset=utf-8
-
-{"items":[{"title":"string","organiser":{
-  "uri":"https://identifier.overheid.nl/tooi/id/gemeente/gm0518",
-  "label":"gemeente Ambt Delden"}}]}
-```
-
-- Responses from the examples in the schemas: the reused `Organisation` brings real ones
-- ADR headers included, request validation stays on
-- Front-end and consumers can start right away
-
-<style scoped>pre { font-size: 0.6em; }</style>
 
 ## Step 6: make it open source
 <!-- _class: chain -->
@@ -461,7 +401,7 @@ npx github:developer-overheid-nl/repo-docs-generator input.json -o .
 ## publiccode.yml: "OAS for open source repositories"
 
 - Machine-readable metadata for public sector software
-- Collaboration with the EU, Italy and Brussels
+- Maintained by the European Commission
 - Name, description, license, maintenance, contacts, standards it supports
 
 ```yaml
@@ -476,17 +416,9 @@ maintenance:
   type: internal
 ```
 
-<style scoped>pre { font-size: 0.6em; }</style>
+<style scoped>pre { font-size: 0.75em; }</style>
 <!--
 - Repository URL is fictional
--->
-
-## DON Checker: publiccode.yml
-<!-- _class: image -->
-![tool-publiccode-checker](./tool-publiccode-checker.png)
-<!--
-- developer-overheid-nl.github.io/don-checker/#/publiccode
-- Same tool, other standard: validated against the official publiccode.yml schema
 -->
 
 ## DON Checker, again
@@ -502,11 +434,13 @@ npx @developer-overheid-nl/don-checker@latest \
 
 <style scoped>pre { font-size: 0.7em; }</style>
 
-## The AI fix loop, again
-
-- Invalid: the agent fixes `publiccode.yml` and runs the checker again
-- Valid: ready to publish
-- Exactly the same loop as for the API: one pattern, many standards
+## DON Checker: publiccode.yml
+<!-- _class: image -->
+![tool-publiccode-checker](./tool-publiccode-checker.png)
+<!--
+- developer-overheid-nl.github.io/don-checker/#/publiccode
+- Same tool, other standard: validated against the official publiccode.yml schema
+-->
 
 ## Step 7: publish for reuse
 <!-- _class: chain -->
@@ -522,10 +456,6 @@ npx @developer-overheid-nl/don-checker@latest \
 <!--
 - 0:22
 -->
-
-## The whole chain
-<!-- _class: chain -->
-![w:1160](./chain-9.png)
 
 ## Tools in the loop
 

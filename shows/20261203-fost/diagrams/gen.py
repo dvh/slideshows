@@ -5,7 +5,7 @@ G=[
    (2,'P(["#quot;Build an API#quot;"]) --> A[AI agent]'),
    (2,'SR[(Skills Register)] -->|API skill| A'),
    (2,'ADR[/API Design Rules/] -->|loaded by the skill| A'),
-   (3,'U[/You/] <-->|Feedback| A'),
+   (3,'U["fa:fa-user Human"] <-->|Feedback| A'),
    (3,'A <-->|Search| SCR[(Schema Register)]'),
    (3,'A --> IN[/input.yaml/]'),
  ]),
@@ -28,7 +28,7 @@ G=[
 ]
 # Edges between columns: (stage, from node, to node). Drawn as overlay by render.py,
 # because mermaid ignores a subgraph's direction as soon as a node links outside it.
-CROSS=[(4,'IN','G'),(6,'O','OG'),(7,'K','S')]
+CROSS=[(4,'IN','G',''),(6,'O','OG',''),(7,'K','S','')]
 def build():
   columns=[]; shown=set()
   for sid,title,st,lines in G:
@@ -46,6 +46,6 @@ def build():
     if old: out.append('  class '+','.join(sorted(old))+' old')
     if new: out.append('  class '+','.join(sorted(new))+' new')
     columns.append({'id':sid,'src':'\n'.join(out)})
-  cross=[[a,b] for st,a,b in CROSS if st<=stage]
+  cross=[[a,b,label,st==stage and stage<9] for st,a,b,label in CROSS if st<=stage]
   return {'columns':columns,'cross':cross}
 print(json.dumps(build()))
