@@ -27,7 +27,7 @@ header: "Header"
       <p class="mb-0">🌳 Biologie</p>
   </div>
   <div>
-    <img src="./img/moi.png" alt="Tom Ootes">
+    <img src="../shared/tom-ootes.png" alt="Tom Ootes">
   </div>
 </div>
 
@@ -70,7 +70,7 @@ header: "Header"
       <li>Nieuwe catalogus: OAS first</li>
   </ul>
   <div class="right">
-    <img src="./img/api-cat.png" alt="OSS Catalogue">
+    <img src="../shared/api-cat-2025-08.png" alt="OSS Catalogue">
   </div>
 </div>
 
@@ -98,7 +98,7 @@ header: "Header"
     <li>Op termijn: features en checks</li>
   </ul>
   <div class="right">
-    <img src="./img/oss-cat.png" alt="OSS Catalogue">
+    <img src="../shared/oss-cat-2025-08.png" alt="OSS Catalogue">
   </div>
 </div>
 
@@ -124,7 +124,7 @@ header: "Header"
 
 ## Blog
 
-<img src="img/blog.png" alt="">
+<img src="../shared/blog-2025-08.png" alt="">
 
 ## Kennisbank: API's
 <!-- _class: title -->

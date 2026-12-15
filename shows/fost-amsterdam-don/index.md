@@ -20,7 +20,7 @@ June 2026
 
 ## A quick rewind
 <!-- _class: image -->
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 <!--
 - 2018: OpenAPI became the mandatory standard for Dutch gov APIs
 - Birth of a national developer portal idea over pizza and beer in Italy
@@ -46,7 +46,7 @@ June 2026
 
 ## Homepage
 <!-- _class: image -->
-![homepage](./homepage.png)
+![homepage](../shared/homepage-2025-12.png)
 
 ## What's inside
 
@@ -85,7 +85,7 @@ June 2026
 
 ## The register today
 <!-- _class: image -->
-![api-register](./api-register.png)
+![api-register](../shared/api-register-2026-06.png)
 
 ## REST-only, OpenAPI-first
 
@@ -171,11 +171,11 @@ Both on the Dutch "comply-or-explain" list (Dutch Standardisation Board).
 
 ## OAS Checker
 <!-- _class: image -->
-![oaschecker](./oaschecker.png)
+![oaschecker](../shared/oaschecker-2025-12.png)
 
 ## How to fix
 <!-- _class: image -->
-![howtofix](./howtofix.png)
+![howtofix](../shared/howtofix-2025-12.png)
 
 ## From validation to insight
 
@@ -189,7 +189,7 @@ Both on the Dutch "comply-or-explain" list (Dutch Standardisation Board).
 
 ## End-of-life phase
 
-![end-of-life](./end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## Versioning, statuses and the runtime gap
 
@@ -232,14 +232,14 @@ info:
 
 ## Arazzo
 <!-- _class: image -->
-![arazzo](./arazzo.png)
+![arazzo](../shared/arazzo-2025-12.png)
 
 ## Agent skills: generators & validators in the AI-loop
 <!-- _class: title -->
 
 ## OpenAPI generator
 <!-- _class: image -->
-![oasgenerator](./oasgenerator.png)
+![oasgenerator](../shared/oasgenerator-2025-12.png)
 
 ## Architecture
 <!-- _class: title -->
@@ -253,7 +253,7 @@ info:
 
 ## Mix & match
 <!-- _class: image -->
-![integrations](./integrations.png)
+![integrations](../shared/integrations-2025-12.png)
 
 ## Frontend
 
@@ -280,7 +280,7 @@ info:
 - Beatrixtheater, Utrecht
 - Free drinks!
 
-![meetup](./meetupqr.png)
+![meetup](../shared/meetupqr.png)
 
 ## Thank you!
 <!-- _class: title -->

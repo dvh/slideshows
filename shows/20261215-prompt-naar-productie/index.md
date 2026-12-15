@@ -48,7 +48,7 @@ Dimitri van Hees
 
 ## Kennisbank: AI-widget
 <!-- _class: image -->
-![kennisbank-ai](./kennisbank-ai.png)
+![kennisbank-ai](../shared/kennisbank-ai-2026-12.png)
 <!--
 - Elke regel van de API Design Rules uitgelegd, met voorbeelden in OpenAPI en de linter-regel die erop controleert
 - Op elke pagina: bekijk of kopieer als Markdown, kopieer een prompt, open in Claude, ChatGPT of Google
@@ -57,7 +57,7 @@ Dimitri van Hees
 
 ## Kennisbank: Markdown
 <!-- _class: image -->
-![kennisbank-md](./kennisbank-md.png)
+![kennisbank-md](../shared/kennisbank-md-2026-12.png)
 <!--
 - Elke pagina is ook beschikbaar als Markdown: zet .md achter de URL
 - Geen navigatie, geen HTML-ruis: de schone bron voor taalmodellen
@@ -65,7 +65,7 @@ Dimitri van Hees
 
 ## Kennisbank: llms.txt
 <!-- _class: image -->
-![llms-txt](./llms-txt.png)
+![llms-txt](../shared/llms-txt-2026-12.png)
 <!--
 - /llms.txt: een index voor taalmodellen, met links naar de Markdown-bronnen
 - Vermeldt dat de Markdown de bron is en dat de officiële standaard leidend is
@@ -76,7 +76,7 @@ Dimitri van Hees
 
 ## OSS-register
 <!-- _class: image -->
-![oss-register](./oss-register.png)
+![oss-register](../shared/oss-register-2026-12.png)
 <!--
 - oss.developer.overheid.nl
 - Open source repositories van de Nederlandse overheid, gevoed door publiccode.yml
@@ -84,7 +84,7 @@ Dimitri van Hees
 
 ## OSS-register: details
 <!-- _class: image -->
-![oss-register-detail](./oss-register-detail.png)
+![oss-register-detail](../shared/oss-register-detail-2026-12.png)
 <!--
 - Voorbeeld: onze eigen OAS Generator, beschrijving en metadata rechtstreeks uit de publiccode.yml
 -->
@@ -94,7 +94,7 @@ Dimitri van Hees
 
 ## API-register
 <!-- _class: image -->
-![api-register](./api-register.png)
+![api-register](../shared/api-register-2026-12.png)
 <!--
 - apis.developer.overheid.nl
 - 329 API's, OpenAPI-first: het OpenAPI Document is de registratie
@@ -102,7 +102,7 @@ Dimitri van Hees
 
 ## API-register: details
 <!-- _class: image -->
-![api-register-detail](./api-register-detail.png)
+![api-register-detail](../shared/api-register-detail-2026-12.png)
 <!--
 - ADR-score per API, berekend met dezelfde checker die je lokaal kunt draaien
 - Openen in ReDoc, Swagger, Stoplight, Bruno; downloaden als OAS 3.0 of 3.1
@@ -113,7 +113,7 @@ Dimitri van Hees
 
 ## Schema-register
 <!-- _class: image -->
-![schema-register](./schema-register.png)
+![schema-register](../shared/schema-register-2026-12.png)
 <!--
 - schemas.developer.overheid.nl
 - Herbruikbare JSON Schema's, health score, dependencies
@@ -122,7 +122,7 @@ Dimitri van Hees
 
 ## Schema-register: details
 <!-- _class: image -->
-![schema-register-detail](./schema-register-detail.png)
+![schema-register-detail](../shared/schema-register-detail-2026-12.png)
 <!--
 - Organisation: geïdentificeerd met de TOOI-URI
 - Deze hergebruiken we straks in de Events API
@@ -133,7 +133,7 @@ Dimitri van Hees
 
 ## Skills-register
 <!-- _class: image -->
-![skills-register](./skills-register.png)
+![skills-register](../shared/skills-register-2026-12.png)
 <!--
 - Agent Skills: instructies en naslagmateriaal die je AI-assistent laadt wanneer het relevant is
 - Open formaat (agentskills.io): Claude Code, Codex, Cursor, Copilot, Gemini CLI en meer
@@ -143,7 +143,7 @@ Dimitri van Hees
 
 ## Skills-register: details
 <!-- _class: image -->
-![skills-register-detail](./skills-register-detail.png)
+![skills-register-detail](../shared/skills-register-detail-2026-12.png)
 <!--
 - don-apis: de API-skill. De SKILL.md wijst de agent de weg naar de API Design Rules, tutorials en tools
 - Skills zijn informatieve samenvattingen (concept), de officiële standaard is leidend
@@ -251,7 +251,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 
 ## OAS Generator
 <!-- _class: image -->
-![tool-oas-generator](./tool-oas-generator.png)
+![tool-oas-generator](../shared/tool-oas-generator-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/oas-generator
 - Links: minimale input. Rechts: een complete OpenAPI 3.1-boilerplate
@@ -296,7 +296,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 
 ## DON Checker: API Design Rules
 <!-- _class: image -->
-![tool-adr-checker](./tool-adr-checker.png)
+![tool-adr-checker](../shared/tool-adr-checker-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/don-checker/#/adr
 - Kies de standaard en de versie, plak of laad een OpenAPI Document
@@ -364,7 +364,7 @@ listEvents(@Query('organiser') organiser: string | undefined, ...)
 
 ## Repo Docs Generator
 <!-- _class: image -->
-![tool-repo-docs-generator](./tool-repo-docs-generator.png)
+![tool-repo-docs-generator](../shared/tool-repo-docs-generator-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/repo-docs-generator
 - Eén input, alle standaardbestanden: README.md, SECURITY.md, CONTRIBUTING.md, publiccode.yml, ...
@@ -421,7 +421,7 @@ npx @developer-overheid-nl/don-checker@latest \
 
 ## DON Checker: publiccode.yml
 <!-- _class: image -->
-![tool-publiccode-checker](./tool-publiccode-checker.png)
+![tool-publiccode-checker](../shared/tool-publiccode-checker-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/don-checker/#/publiccode
 - Zelfde tool, andere standaard: gevalideerd tegen het officiële publiccode.yml-schema

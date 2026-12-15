@@ -64,7 +64,7 @@ Dimitri van Hees
 
 ## End-of-life
 
-![end-of-life](./end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## API register extensions
 

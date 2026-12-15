@@ -157,7 +157,7 @@ Dimitri van Hees
 
 ## Aanleverprocedure
 
-![aanleverprocedure](aanlevering.png)
+![aanleverprocedure](../shared/aanlevering.png)
 
 ## API toevoegen
 
@@ -281,7 +281,7 @@ info:
 
 ## API Lifecycle "End-of-Life" phase
 
-![end-of-life](end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## RFC9745: The Deprecation HTTP Response Header Field
 

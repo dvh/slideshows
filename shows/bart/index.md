@@ -119,7 +119,7 @@ Beer API for demo purposes.
 
 ## Tadaaaaaaaaaaa!
 
-![oas](./oas.png)
+![oas](../shared/openapi-initiative.png)
 
 ## OpenAPI Specification (OAS) 3
 
@@ -135,7 +135,7 @@ Beer API for demo purposes.
 ## PTLO
 <!-- _class: image -->
 
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 
 ## Kennisplatform API's
 
@@ -223,7 +223,7 @@ Aanmelden: https://www.geonovum.nl/agenda/kennisplatform-apis-speciale-editie
 
 ## DVLA
 <!-- _class: image -->
-![dvla](./dvla.png)
+![dvla](../shared/dvla.png)
 
 ## https:\/\/api.developer.overheid.nl/api-register/v1/openapi.json
 

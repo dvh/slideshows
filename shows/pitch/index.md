@@ -14,7 +14,7 @@ Dimitri van Hees
 
 ## Organisatie
 
-![organisatie](./organisatie.png)
+![organisatie](../shared/organisatie.png)
 
 ## Kernteam
 
@@ -42,7 +42,7 @@ Dimitri van Hees
 ## Homepage
 <!-- _class: image -->
 
-![homepage](./homepage.png)
+![homepage](../shared/homepage-2025-05.png)
 
 ## Release early, release often
 <!-- _class: title -->
@@ -63,7 +63,7 @@ Dimitri van Hees
 
 ## Implementatieondersteuning API's
 
-![implementatieondersteuning](./implementatieondersteuning.png)
+![implementatieondersteuning](../shared/implementatieondersteuning-2025-05.png)
 
 ## Nieuwe ADR validator
 
@@ -141,11 +141,11 @@ Dimitri van Hees
 
 ## DVLA-1
 <!-- _class: image -->
-![dvla-1](./dvla.png)
+![dvla-1](../shared/dvla.png)
 
 ## DVLA-2
 <!-- _class: image -->
-![dvla-2](./dvla2.png)
+![dvla-2](../shared/dvla2.png)
 
 ## schemas.developer.overheid.nl
 

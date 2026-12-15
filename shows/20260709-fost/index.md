@@ -21,7 +21,7 @@ July 9, 2026
 
 ## A quick rewind
 <!-- _class: image -->
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 <!--
 - Quick rewind
 - Certificate of the Dutch Standardisation Board
@@ -31,7 +31,7 @@ July 9, 2026
 
 ## Homepage
 <!-- _class: image -->
-![homepage](./homepage.png)
+![homepage](../shared/homepage-2025-12.png)
 <!--
 - Meet: developer.overheid.nl: Developer Portal of the Dutch Government
 -->
@@ -63,7 +63,7 @@ July 9, 2026
 
 ## The register today
 <!-- _class: image -->
-![api-register](./api-register.png)
+![api-register](../shared/api-register-2026-06.png)
 
 ## OpenAPI-first, REST(ish/ful)-only
 
@@ -89,11 +89,11 @@ Both on the Dutch "comply-or-explain" list (Dutch Standardisation Board).
 
 ## OAS Checker
 <!-- _class: image -->
-![oaschecker](./oaschecker.png)
+![oaschecker](../shared/oaschecker-2025-12.png)
 
 ## How to fix
 <!-- _class: image -->
-![howtofix](./howtofix.png)
+![howtofix](../shared/howtofix-2025-12.png)
 
 ## API-lifecycle
 <!--
@@ -101,7 +101,7 @@ Both on the Dutch "comply-or-explain" list (Dutch Standardisation Board).
 - So we've introduced an extension
 -->
 
-![end-of-life](./end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## API register extensions
 <!--
@@ -149,7 +149,7 @@ info:
 <!--
 - Resuable JSON schemas to the rescue
 -->
-![schemas](./schemas.png)
+![schemas](../shared/schemas-2026-05.png)
 
 ## The Schema Register
 <!-- _class: title -->
@@ -183,7 +183,7 @@ info:
 - But that's a different story so I'll skip this slide for now
 -->
 
-![json-ld](./json-ld.png)
+![json-ld](../shared/json-ld-2026-06.png)
 
 ## "Tools in the loop"
 <!-- _class: title -->

@@ -25,21 +25,21 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 ## developer.italia.it
 <!-- _class:image -->
 
-![italia](./italia.png)
+![italia](../shared/italia-2025-09.png)
 
 ## developer.tech.gov.sg
 <!-- _class:image -->
 
-![singapore](./singapore.png)
+![singapore](../shared/singapore-2025-09.png)
 
 ## developer.overheid.nl
 <!-- _class: image -->
 
-![homepage](./homepage.png)
+![homepage](../shared/homepage-2025-05.png)
 
 ## Organisatie
 
-![organisatie](./organisatie.png)
+![organisatie](../shared/organisatie.png)
 
 ## Kernteam
 
@@ -66,7 +66,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## Implementatieondersteuning API's
 
-![implementatieondersteuning](./implementatieondersteuning.png)
+![implementatieondersteuning](../shared/implementatieondersteuning-2025-05.png)
 
 ## Integratie communities
 
@@ -121,7 +121,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## Nieuwe aanleverprocedure
 
-![aanleverprocedure](aanlevering.png)
+![aanleverprocedure](../shared/aanlevering.png)
 
 ## API verwijderen
 
@@ -133,7 +133,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## API Lifecycle "End-of-Life" phase
 
-![end-of-life](end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## Geen standaard, wél API register extensie
 
@@ -190,11 +190,11 @@ info:
 
 ## DVLA-1
 <!-- _class: image -->
-![dvla-1](./dvla.png)
+![dvla-1](../shared/dvla.png)
 
 ## DVLA-2
 <!-- _class: image -->
-![dvla-2](./dvla2.png)
+![dvla-2](../shared/dvla2.png)
 
 ## schemas.developer.overheid.nl
 

@@ -45,7 +45,7 @@ header: "Header"
       <p class="mb-0">🌳 Love biology</p>
   </div>
   <div>
-    <img src="./img/moi.png" alt="Tom Ootes">
+    <img src="../shared/tom-ootes.png" alt="Tom Ootes">
   </div>
 </div>
 
@@ -156,14 +156,14 @@ header: "Header"
 </div>
 
 ## Blog
-<img src="img/blog.png" alt="">
+<img src="../shared/blog-2025-08.png" alt="">
 
 ## API Catalogue
-<img src="./img/api-cat.png" alt="OSS Catalogue">
+<img src="../shared/api-cat-2025-08.png" alt="OSS Catalogue">
 
 ## Open Source Catalogue
 
-<img src="./img/oss-cat.png" alt="OSS Catalogue">
+<img src="../shared/oss-cat-2025-08.png" alt="OSS Catalogue">
 
 ## Future plans 🧑🏻‍🔧
 

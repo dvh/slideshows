@@ -81,7 +81,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## API Lifecycle "End-of-Life" phase
 
-![end-of-life](end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## Geen standaard, wél API register extensie
 
@@ -127,7 +127,7 @@ workflows:
 
 ## Arazzo.png
 <!-- _class: image -->
-![arazzo](./arazzo.png)
+![arazzo](../shared/arazzo-2025-12.png)
 
 ## JSON Schemas
 <!-- _class: title -->
@@ -135,7 +135,7 @@ workflows:
 ## schemas img
 <!-- _class: image -->
 
-![schemas](schemas.png)
+![schemas](../shared/schemas-2026-05.png)
 
 ## Schema register
 
@@ -151,7 +151,7 @@ workflows:
 
 ## HLA
 <!-- _class: image -->
-![hla](./hla.png)
+![hla](../shared/hla-2025-12.png)
 
 ## Losse repositories
 
@@ -162,4 +162,4 @@ workflows:
 
 ## Mix & Match
 <!-- _class: image -->
-![ptlo](./integrations.png)
+![ptlo](../shared/integrations-2025-12.png)

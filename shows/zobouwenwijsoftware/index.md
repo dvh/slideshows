@@ -6,11 +6,11 @@ headingDivider: 2
 
 ## HLA
 <!-- _class: image -->
-![hla](./hla.png)
+![hla](../shared/hla-2025-12.png)
 
 ## Integrations
 <!-- _class: image -->
-![hla](../apidays-paris/integrations.png)
+![hla](../shared/integrations-2025-12.png)
 
 ## 2026
 

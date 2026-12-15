@@ -141,7 +141,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## Nieuwe aanleverprocedure
 
-![aanleverprocedure](aanlevering.png)
+![aanleverprocedure](../shared/aanlevering.png)
 
 ## API verwijderen
 
@@ -153,7 +153,7 @@ https://www.opslevel.com/resources/developer-portals-what-are-they-and-why-do-yo
 
 ## API Lifecycle "End-of-Life" phase
 
-![end-of-life](end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## Geen standaard, wél API register extensie
 

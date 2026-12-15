@@ -48,7 +48,7 @@ June 2026
 
 ## The PTOLU connection
 <!-- _class: image -->
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 <!--
 - PTOLU = comply or explain
 - We've standardised HOW we describe APIs (OAS) and HOW they behave (ADR)
@@ -60,7 +60,7 @@ June 2026
 
 ## schemas.developer.overheid.nl
 <!-- _class: image -->
-![schemas](./schemas.png)
+![schemas](../shared/schemas-2026-05.png)
 
 ## What it offers
 
@@ -128,7 +128,7 @@ responses:
 
 ## Architecture
 <!-- _class: image -->
-![architecture](./schemas_architectuur.png)
+![architecture](../shared/schemas-architectuur-2026-04.png)
 
 ## Schema Design Rules
 <!-- _class: title -->
@@ -154,7 +154,7 @@ responses:
 
 ## JSON-LD
 <!-- _class: image -->
-![jsonld](./json-ld.png)
+![jsonld](../shared/json-ld-2026-06.png)
 
 ## How it all fits together
 
@@ -253,7 +253,7 @@ export interface Address {
 - Beatrixtheater, Utrecht
 - Free drinks!
 
-![meetup](./meetupqr.png)
+![meetup](../shared/meetupqr.png)
 
 ## Thank you!
 <!-- _class: title -->

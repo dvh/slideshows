@@ -22,7 +22,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Introduction
 <!-- _class: image -->
-![ptolu](./ptolu.png)
+![ptolu](../shared/ptolu.png)
 <!--
 - Dimitri van Hees: API architect, Product Owner developer.overheid.nl
 - Co-owner and beer brewer @ Brouwtoren, Nijmegen
@@ -50,7 +50,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Knowledge Base: AI widget
 <!-- _class: image -->
-![kennisbank-ai](./kennisbank-ai.png)
+![kennisbank-ai](../shared/kennisbank-ai-2026-12.png)
 <!--
 - Every rule of the API Design Rules explained, with examples in OpenAPI and the linter rule that checks it
 - On every page: view or copy as Markdown, copy a prompt, open in Claude, ChatGPT or Google
@@ -59,7 +59,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Knowledge Base: Markdown
 <!-- _class: image -->
-![kennisbank-md](./kennisbank-md.png)
+![kennisbank-md](../shared/kennisbank-md-2026-12.png)
 <!--
 - Every page is also available as Markdown: add .md to the URL
 - No navigation, no HTML noise: the clean source for language models
@@ -67,7 +67,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Knowledge Base: llms.txt
 <!-- _class: image -->
-![llms-txt](./llms-txt.png)
+![llms-txt](../shared/llms-txt-2026-12.png)
 <!--
 - /llms.txt: an index for language models, linking to the Markdown sources
 - States that the Markdown is the source and that the official standard is leading
@@ -78,7 +78,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Open Source Register
 <!-- _class: image -->
-![oss-register](./oss-register.png)
+![oss-register](../shared/oss-register-2026-12.png)
 <!--
 - oss.developer.overheid.nl
 - Open source repositories of the Dutch government, fed by publiccode.yml
@@ -86,7 +86,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Open Source Register: details
 <!-- _class: image -->
-![oss-register-detail](./oss-register-detail.png)
+![oss-register-detail](../shared/oss-register-detail-2026-12.png)
 <!--
 - Example: our own OAS Generator, description and metadata straight from its publiccode.yml
 -->
@@ -96,7 +96,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## API Register
 <!-- _class: image -->
-![api-register](./api-register.png)
+![api-register](../shared/api-register-2026-12.png)
 <!--
 - apis.developer.overheid.nl
 - 329 APIs, OpenAPI-first: the OpenAPI Document is the registration
@@ -104,7 +104,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## API Register: details
 <!-- _class: image -->
-![api-register-detail](./api-register-detail.png)
+![api-register-detail](../shared/api-register-detail-2026-12.png)
 <!--
 - ADR score per API, computed with the same checker you can run locally
 - Open in ReDoc, Swagger, Stoplight, Bruno; download as OAS 3.0 or 3.1
@@ -115,7 +115,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Schema Register
 <!-- _class: image -->
-![schema-register](./schema-register.png)
+![schema-register](../shared/schema-register-2026-12.png)
 <!--
 - schemas.developer.overheid.nl
 - Reusable JSON Schemas, health score, dependencies
@@ -124,7 +124,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Schema Register: details
 <!-- _class: image -->
-![schema-register-detail](./schema-register-detail.png)
+![schema-register-detail](../shared/schema-register-detail-2026-12.png)
 <!--
 - Organisation: identified by its TOOI URI
 - We will reuse this one in the Events API later
@@ -135,7 +135,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Skills Register
 <!-- _class: image -->
-![skills-register](./skills-register.png)
+![skills-register](../shared/skills-register-2026-12.png)
 <!--
 - Agent Skills: instructions and reference material your AI assistant loads when relevant
 - Open format (agentskills.io): Claude Code, Codex, Cursor, Copilot, Gemini CLI and more
@@ -145,7 +145,7 @@ Slot: 10:15 - 10:40 (25 minutes), aim for 22 + questions
 
 ## Skills Register: details
 <!-- _class: image -->
-![skills-register-detail](./skills-register-detail.png)
+![skills-register-detail](../shared/skills-register-detail-2026-12.png)
 <!--
 - don-apis: the API skill. Its SKILL.md routes the agent to the API Design Rules, tutorials and tools
 - Skills are informative summaries (concept), the official standard is leading
@@ -266,7 +266,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 
 ## OAS Generator
 <!-- _class: image -->
-![tool-oas-generator](./tool-oas-generator.png)
+![tool-oas-generator](../shared/tool-oas-generator-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/oas-generator
 - Left: minimal input. Right: a complete OpenAPI 3.1 boilerplate
@@ -311,7 +311,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 
 ## DON Checker: API Design Rules
 <!-- _class: image -->
-![tool-adr-checker](./tool-adr-checker.png)
+![tool-adr-checker](../shared/tool-adr-checker-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/don-checker/#/adr
 - Pick the standard and the version, paste or load an OpenAPI Document
@@ -379,7 +379,7 @@ listEvents(@Query('organiser') organiser: string | undefined, ...)
 
 ## Repo Docs Generator
 <!-- _class: image -->
-![tool-repo-docs-generator](./tool-repo-docs-generator.png)
+![tool-repo-docs-generator](../shared/tool-repo-docs-generator-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/repo-docs-generator
 - One input, all standard files: README.md, SECURITY.md, CONTRIBUTING.md, publiccode.yml, ...
@@ -436,7 +436,7 @@ npx @developer-overheid-nl/don-checker@latest \
 
 ## DON Checker: publiccode.yml
 <!-- _class: image -->
-![tool-publiccode-checker](./tool-publiccode-checker.png)
+![tool-publiccode-checker](../shared/tool-publiccode-checker-2026-12.png)
 <!--
 - developer-overheid-nl.github.io/don-checker/#/publiccode
 - Same tool, other standard: validated against the official publiccode.yml schema

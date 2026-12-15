@@ -300,7 +300,7 @@ Bestaande schema's om de regels aan te toetsen:
 
 ## Voorbeeld: semantiek in Italië
 <!-- _class: image -->
-![json-ld](./json-ld.png)
+![json-ld](../shared/json-ld-2026-06.png)
 <!--
 - Ter illustratie van een extensie, niet als voorstel
 - Italië: x-jsonld-extensie (nog OAS 3.0) die verwijst naar linked data in hun SPARQL-endpoint

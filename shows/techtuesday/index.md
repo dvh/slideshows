@@ -139,7 +139,7 @@ Beer API for demo purposes.
 
 ## Tadaaaaaaaaaaa
 
-![oas](./oas.png)
+![oas](../shared/openapi-initiative.png)
 
 ## OpenAPI Specification (OAS) 3
 
@@ -160,7 +160,7 @@ Beer API for demo purposes.
 ## PTLO
 <!-- _class: image -->
 
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 
 ## NLGov API Strategy
 <!-- _class: title -->
@@ -269,7 +269,7 @@ docker run --rm --entrypoint=sh \
 ## The best enabler
 <!-- _class: image -->
 
-![alt text](./trump.webp)
+![alt text](../shared/trump.webp)
 
 ## Developer portal
 
@@ -284,17 +284,17 @@ docker run --rm --entrypoint=sh \
 ## developer.italia.it
 <!-- _class: image -->
 
-![italia](./italia.png)
+![italia](../shared/italia-2025-09.png)
 
 ## developer.tech.gov.sg
 <!-- _class: image -->
 
-![singapore](./singapore.png)
+![singapore](../shared/singapore-2025-09.png)
 
 ## don homepage
 <!-- _class: image -->
 
-![don](./homepage.png)
+![don](../shared/homepage-2025-05.png)
 
 ## Release early, release often
 <!-- _class: title -->
@@ -358,7 +358,7 @@ docker run --rm --entrypoint=sh \
 
 ## API Lifecycle
 
-![end-of-life](end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## API register extensions
 
@@ -453,7 +453,7 @@ info:
 
 ## DVLA
 <!-- _class: image -->
-![dvla](./dvla.png)
+![dvla](../shared/dvla.png)
 
 ## Typescript
 

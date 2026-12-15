@@ -14,7 +14,7 @@ December 11, 2025
 
 ## Introduction
 <!-- _class: image -->
-![ptlo](./ptolu.png)
+![ptlo](../shared/ptolu.png)
 
 <!--
 - Feels like coming home, little recap
@@ -49,7 +49,7 @@ December 11, 2025
 
 ## homepage
 <!-- _class: image -->
-![homepage](./homepage.png)
+![homepage](../shared/homepage-2025-12.png)
 
 ## IT acceleration in The Netherlands
 <!-- and the second reason... -->
@@ -59,7 +59,7 @@ December 11, 2025
 
 ## Trump
 <!-- _class: image -->
-![trump](./trump.webp)
+![trump](../shared/trump.webp)
 
 ## IT acceleration in The Netherlands (and Europe!)
 
@@ -157,11 +157,11 @@ rules:
 
 ## OAS Checker.png
 <!-- _class: image -->
-![oaschecker](./oaschecker.png)
+![oaschecker](../shared/oaschecker-2025-12.png)
 
 ## Howtofix.png
 <!-- _class: image -->
-![howtofix](./howtofix.png)
+![howtofix](../shared/howtofix-2025-12.png)
 
 ## Impact analyses for new rules
 <!-- _class: title -->
@@ -199,7 +199,7 @@ rules:
 
 ## End-of-life phase
 
-![end-of-life](./end-of-life.png)
+![end-of-life](../shared/end-of-life.png)
 
 ## Versioning and statuses
 <!-- DX low when you have to parse runtime headers; what about closed apis? Perhaps we'll do it both, but urge to fix this in openapi, along with the version! Have a look at the SIG -->
@@ -237,7 +237,7 @@ info:
 
 ## Arazzo.png
 <!-- _class: image -->
-![arazzo](./arazzo.png)
+![arazzo](../shared/arazzo-2025-12.png)
 <!-- obtaining a permit involves many different APIs -->
 
 ## Project landscape
@@ -245,7 +245,7 @@ info:
 
 ## HLA
 <!-- _class: image -->
-![hla](./hla.png)
+![hla](../shared/hla-2025-12.png)
 
 ## Separate repositories
 <!-- 
@@ -258,7 +258,7 @@ info:
 
 ## Integrations
 <!-- _class: image -->
-![ptlo](./integrations.png)
+![ptlo](../shared/integrations-2025-12.png)
 
 ## Frontend
 
@@ -281,7 +281,7 @@ info:
 
 ## OAS Generator
 <!-- _class: image -->
-![oasgenerator](./oasgenerator.png)
+![oasgenerator](../shared/oasgenerator-2025-12.png)
 
 ## Reusable ADR schemas and components
 <!-- schema register (based on DVLA presentation last year) -->

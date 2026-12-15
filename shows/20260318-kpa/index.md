@@ -28,7 +28,7 @@ Dimitri van Hees
 
 ## OAS 3.1
 
-![ptolu](ptolu.png)
+![ptolu](../shared/forum-standaardisatie-openapi-2026-03.png)
 
 ## JSON Schema is de gemeenschappelijke taal tussen developers, systemen, code én AI
 <!-- _class: title -->
@@ -45,7 +45,7 @@ Dimitri van Hees
 
 ## DVLA
 <!-- _class: image -->
-![dvla](./dvla.png)
+![dvla](../shared/dvla.png)
 
 ## Sourcemeta One
 
@@ -148,7 +148,7 @@ content:
 
 ## Mix & Match
 <!-- _class: image -->
-![ptlo](./integrations.png)
+![ptlo](../shared/integrations-2025-12.png)
 
 ## API-register
 <!-- _class: title -->

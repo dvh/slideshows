@@ -198,14 +198,14 @@ validate \
 <!-- Dimitri -->
 
 - OpenAPI 3.1 komt eraan!
-![ptolu](./ptolu.png)
+![ptolu](../shared/forum-standaardisatie-openapi-2026-03.png)
 
 - Herbruikbare JSON Schema's
 - Herbruikbare OAS components
 
 ## Huidige work-in-progress
 
-![package](./schemas_architectuur.png)
+![package](../shared/schemas-architectuur-2026-04.png)
 
 ## Voorbeeld
 
