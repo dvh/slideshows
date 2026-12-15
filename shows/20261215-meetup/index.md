@@ -462,5 +462,5 @@ npx @developer-overheid-nl/don-checker@latest \
 Dimitri van Hees
 E-mail: <d.vanhees@geonovum.nl>
 LinkedIn: <https://www.linkedin.com/in/dimitrivanhees/>
-Slides: <https://dvh.github.io/slideshows/20261215-prompt-naar-productie>
+Slides: <https://dvh.github.io/slideshows/20261215-meetup>
 Github: <https://github.com/developer-overheid-nl>

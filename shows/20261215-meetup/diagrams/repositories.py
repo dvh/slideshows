@@ -1,4 +1,4 @@
-# Render: python3 diagrams/repositories.py $PWD/repositories.png  (vanuit shows/20261215-prompt-naar-productie)
+# Render: python3 diagrams/repositories.py $PWD/repositories.png  (vanuit shows/20261215-meetup)
 # High-level architecture of the repositories behind the chain. An arrow A -> B means "A supplies B", so B depends on A.
 # Every edge was checked against the code of the repositories on 2026-12-15; the comment says where.
 import sys,glob,os,subprocess,tempfile
