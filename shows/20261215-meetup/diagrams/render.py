@@ -1,4 +1,4 @@
-# Render: for s in 2 3 4 5 6 7 8; do python3 diagrams/render.py $s $PWD/chain-$s.png; done  (vanuit shows/20261215-meetup)
+# Render: for s in 2 3 4 5 6 7 8 9; do python3 diagrams/render.py $s $PWD/chain-$s.png; done  (vanuit shows/20261215-meetup)
 # Each column is its own mermaid diagram (so its top-to-bottom direction holds);
 # edges between columns are drawn afterwards as an SVG overlay.
 import sys,json,subprocess,glob,re,os

@@ -15,141 +15,48 @@ section.chain img { max-height: none; }
 
 Dimitri van Hees
 15 december 2026
-<!--
-- Dimitri van Hees: API-architect, Product Owner developer.overheid.nl
-- Mede-eigenaar en bierbrouwer bij Brouwtoren, Nijmegen
--->
 
-## HLA: de repositories achter de keten
-<!-- _class: chain -->
-![w:1160](./repositories.png)
-<!--
-- 0:01
-- developer.overheid.nl: het ontwikkelaarsportaal van de Nederlandse overheid, met kennisbank, blog, tools en registers
-- Standaarden doen er pas toe als developers ze echt toepassen. Daarom is compliance bij ons een keten van gekoppelde tools en registers, geen controle achteraf
-- Alles staat op github.com/developer-overheid-nl, een pijl betekent "levert aan"
-- De kern: het OSS-register en de tools achter het API-register komen uit bij dezelfde don-checker en adr-rulesets. Lokaal goed is in het register goed
-- Grijs is extern: de checker draait op OpenLint, de ADR worden automatisch gesynct vanaf Logius, en onze codegen-templates draaien op OpenAPI Generator
-- Het API-register roept de checker aan via de Tools API, het OSS-register draait hem zelf als CLI
-- don-site (de kennisbank) staat technisch los. De regels verwijzen er alleen met een link naar, voor de uitleg
-- don-static levert de OpenAPI-components aan de OAS Generator en de schema's aan het Schema-register
-- De Tools API is zelf gegenereerd met onze codegen-templates
-- Het Skills-register verzamelt skills uit marketplaces, plugins en losse skills. Die kunnen overal staan, daarom staan ze niet in beeld. API en website zijn nog open PR's
-- De oas-generator en de repo-docs-generator zijn losse tools, ze zitten niet in don-tools
-- Niet in beeld: don-infra (deployment) en don-crawler (zoekt publiccode.yml voor het OSS-register)
--->
+## DON landschap anno december 2026
+
+- **Kennisbank** Standaarden en uitleg
+- **API-register** API's van de overheid
+- **OSS-register** Open source van de overheid
+- **OAS Generator** Eenvoudig een `openapi.json`
+- **DON Checker** Toetst standaarden
+- **Codegen-templates** Van `openapi.json` naar code
+- **Repo Docs Generator** Klaar voor open source
+- **Schema-register** Herbruikbare JSON schema's
+- **Skills-register** Kennis voor AI-agents
+
+<style scoped>
+ul { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 24px; margin: 32px 0 0 !important; padding: 0 !important; }
+li { list-style: none; margin: 0; padding: 32px 8px; text-align: center; font-size: 0.75em; background: #e6f0f8; border: 2px solid #017bc6; }
+li strong { display: block; margin-bottom: 8px; font-size: 1.2em; color: #154273; }
+</style>
 
 ## Kennisbank
 <!-- _class: title -->
-<!--
-- 0:03
-- Richtlijnen, standaarden, tutorials en tools voor iedereen die software bouwt voor de overheid
--->
 
 ## Kennisbank: AI-widget
 <!-- _class: image -->
 ![kennisbank-ai](../shared/kennisbank-ai-2026-12.png)
-<!--
-- Elke regel van de API Design Rules uitgelegd, met voorbeelden in OpenAPI en de linter-regel die erop controleert
-- Op elke pagina: bekijk of kopieer als Markdown, kopieer een prompt, open in Claude, ChatGPT of Google
-- De prompt verwijst de assistent naar de Markdown-bron
--->
 
 ## Kennisbank: Markdown
 <!-- _class: image -->
 ![kennisbank-md](../shared/kennisbank-md-2026-12.png)
-<!--
-- Elke pagina is ook beschikbaar als Markdown: zet .md achter de URL
-- Geen navigatie, geen HTML-ruis: de schone bron voor taalmodellen
--->
 
 ## Kennisbank: llms.txt
 <!-- _class: image -->
 ![llms-txt](../shared/llms-txt-2026-12.png)
-<!--
-- /llms.txt: een index voor taalmodellen, met links naar de Markdown-bronnen
-- Vermeldt dat de Markdown de bron is en dat de officiële standaard leidend is
--->
 
-## OSS-register
+## Registers
 <!-- _class: title -->
 
-## OSS-register
-<!-- _class: image -->
-![oss-register](../shared/oss-register-2026-12.png)
-<!--
-- oss.developer.overheid.nl
-- Open source repositories van de Nederlandse overheid, gevoed door publiccode.yml
--->
+## HLA anno december 2026
+<!-- _class: chain -->
+![w:1160](./repositories.png)
 
-## OSS-register: details
-<!-- _class: image -->
-![oss-register-detail](../shared/oss-register-detail-2026-12.png)
-<!--
-- Voorbeeld: onze eigen OAS Generator, beschrijving en metadata rechtstreeks uit de publiccode.yml
--->
-
-## API-register
-<!-- _class: title -->
-
-## API-register
-<!-- _class: image -->
-![api-register](../shared/api-register-2026-12.png)
-<!--
-- apis.developer.overheid.nl
-- 329 API's, OpenAPI-first: het OpenAPI Document is de registratie
--->
-
-## API-register: details
-<!-- _class: image -->
-![api-register-detail](../shared/api-register-detail-2026-12.png)
-<!--
-- ADR-score per API, berekend met dezelfde checker die je lokaal kunt draaien
-- Openen in ReDoc, Swagger, Stoplight, Bruno; downloaden als OAS 3.0 of 3.1
--->
-
-## Schema-register
-<!-- _class: title -->
-
-## Schema-register
-<!-- _class: image -->
-![schema-register](../shared/schema-register-2026-12.png)
-<!--
-- schemas.developer.overheid.nl
-- Herbruikbare JSON Schema's, health score, dependencies
-- Bèta: $ref tijdens het ontwerpen, kopiëren of bundelen voor productie
--->
-
-## Schema-register: details
-<!-- _class: image -->
-![schema-register-detail](../shared/schema-register-detail-2026-12.png)
-<!--
-- Organisation: geïdentificeerd met de TOOI-URI
-- Deze hergebruiken we straks in de Events API
--->
-
-## Skills-register
-<!-- _class: title -->
-
-## Skills-register
-<!-- _class: image -->
-![skills-register](../shared/skills-register-2026-12.png)
-<!--
-- Agent Skills: instructies en naslagmateriaal die je AI-assistent laadt wanneer het relevant is
-- Open formaat (agentskills.io): Claude Code, Codex, Cursor, Copilot, Gemini CLI en meer
-- 68 skills, te filteren op plugin en organisatie
-- Screenshot van de testomgeving: skills-register.don.projects.digilab.network
--->
-
-## Skills-register: details
-<!-- _class: image -->
-![skills-register-detail](../shared/skills-register-detail-2026-12.png)
-<!--
-- don-apis: de API-skill. De SKILL.md wijst de agent de weg naar de API Design Rules, tutorials en tools
-- Skills zijn informatieve samenvattingen (concept), de officiële standaard is leidend
--->
-
-## Hoe het allemaal samenkomt
+## Hoe het allemaal samenkomt: "Bouw een API voor de overheid"
 <!-- _class: title -->
 <!--
 - 0:07
@@ -178,7 +85,7 @@ Dimitri van Hees
 - En hij wijst de agent op de build flow (don-tools): OAS Generator, DON Checker, Schema-register, codegen
 -->
 
-## Stap 2: vul de input in, samen met AI
+## Stap 2: zoek en stem af, samen met AI
 <!-- _class: chain -->
 ![w:1022](./chain-3.png)
 <!--
@@ -198,6 +105,10 @@ Dimitri van Hees
 - De volgende versie van JSON Schema weigert onbekende keywords zonder x-
 - Issues op GitHub: Geonovum/KP-APIs, label "WG: Schema design rules"
 -->
+
+## Stap 3: vul de input in
+<!-- _class: chain -->
+![w:1022](./chain-4.png)
 
 ## input.yaml: hergebruik `Organisation`, met filter
 
@@ -230,9 +141,9 @@ resources:
 - Filters worden queryparameters op de collectie
 -->
 
-## Stap 3: genereer het contract
+## Stap 4: genereer het contract
 <!-- _class: chain -->
-![w:1160](./chain-4.png)
+![w:1160](./chain-5.png)
 
 ## OAS Generator: bewust een CLI
 
@@ -290,9 +201,9 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 - Collectie verpakt in items, zodat paginering later kan zonder breaking change
 -->
 
-## Stap 4: valideer het OpenAPI Document
+## Stap 5: valideer het OpenAPI Document
 <!-- _class: chain -->
-![w:1160](./chain-5.png)
+![w:1160](./chain-6.png)
 
 ## DON Checker: API Design Rules
 <!-- _class: image -->
@@ -304,7 +215,7 @@ npx github:developer-overheid-nl/oas-generator input.yaml -o openapi.json
 - Dezelfde checker, dezelfde regels als de CLI en het API-register
 -->
 
-## DON Checker: antwoord op de waarheidsvraag
+## DON Checker
 
 ```sh
 npx @developer-overheid-nl/don-checker validate --standard adr --input openapi.json
@@ -333,9 +244,9 @@ Errors (1)
 - Aanleiding in juli: gecompromitteerde dependency van Spectral, issues wekenlang onbeantwoord
 -->
 
-## Stap 5: van contract naar code
+## Stap 6: van `openapi.json` naar code
 <!-- _class: chain -->
-![w:1160](./chain-6.png)
+![w:1160](./chain-7.png)
 
 ## Codegen-templates: onze eigen smaken
 
@@ -358,17 +269,9 @@ listEvents(@Query('organiser') organiser: string | undefined, ...)
 - Node/NestJS is het verst, de andere zijn basisvarianten
 -->
 
-## Stap 6: maak het open source
+## Stap 7: maak het open source
 <!-- _class: chain -->
-![w:1160](./chain-7.png)
-
-## Repo Docs Generator
-<!-- _class: image -->
-![tool-repo-docs-generator](../shared/tool-repo-docs-generator-2026-12.png)
-<!--
-- developer-overheid-nl.github.io/repo-docs-generator
-- Eén input, alle standaardbestanden: README.md, SECURITY.md, CONTRIBUTING.md, publiccode.yml, ...
--->
+![w:1160](./chain-8.png)
 
 ## Repo Docs Generator
 
@@ -380,8 +283,17 @@ npx github:developer-overheid-nl/repo-docs-generator input.json -o .
 - En een `publiccode.yml`
 - Zelfde patroon: de agent verzamelt de input, de generator doet de rest
 - Bestaand project? De agent leest de git remote, `openapi.json` en `package.json`
+- Dezelfde tool in de browser: <https://developer-overheid-nl.github.io/repo-docs-generator>
 
 <style scoped>pre { font-size: 0.7em; }</style>
+
+## Repo Docs Generator
+<!-- _class: image -->
+![tool-repo-docs-generator](../shared/tool-repo-docs-generator-2026-12.png)
+<!--
+- developer-overheid-nl.github.io/repo-docs-generator
+- Eén input, alle standaardbestanden: README.md, SECURITY.md, CONTRIBUTING.md, publiccode.yml, ...
+-->
 
 ## publiccode.yml: "OAS voor open source repo's"
 
@@ -416,6 +328,7 @@ npx @developer-overheid-nl/don-checker@latest \
 - Zelfde tool, zelfde CLI, andere ruleset
 - Wissel de ruleset en het werkt voor alles met regels
 - De exit code is het signaal, voor agents én pipelines
+- Dezelfde tool in de browser: <https://developer-overheid-nl.github.io/don-checker/#/publiccode>
 
 <style scoped>pre { font-size: 0.7em; }</style>
 
@@ -427,9 +340,9 @@ npx @developer-overheid-nl/don-checker@latest \
 - Zelfde tool, andere standaard: gevalideerd tegen het officiële publiccode.yml-schema
 -->
 
-## Stap 7: publiceer voor hergebruik
+## Stap 8: publiceer voor hergebruik
 <!-- _class: chain -->
-![w:1160](./chain-8.png)
+![w:1160](./chain-9.png)
 <!--
 - Push code en documentatie naar code.overheid.nl, onze nieuwe Forgejo-instance. Van daaruit naar het API-register en het OSS-register
 - API-register: POST de URL van het OpenAPI Document plus de TOOI-URI van de organisatie. Het OpenAPI Document is de registratie
